@@ -40,7 +40,7 @@ def fresh_shell(seed, index):
 
     The shape and the initialisation bounds are a web's (SIREN: the first layer uniform on
     +-1/fan_in, the rest on +-sqrt(6/fan_in)/omega0), so a fresh shell and a shell fitted in
-    `wetware-hq/web` are the same object; only the bytes differ. A fresh shell is a frozen
+    `wetwareorg/web` are the same object; only the bytes differ. A fresh shell is a frozen
     surface, not a model of anything, and §11 says so.
     """
     stream, pos, blocks = bytearray(), 0, 0

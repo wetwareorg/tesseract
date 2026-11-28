@@ -67,7 +67,7 @@ A **receipt** is the record of a graded run and lives outside the derivation: `{
 2. Run the reflex baseline for each goal: `compile` on the goal's first machine with no search.
 3. Serialise one submission per derivation, batch them, and send with `x-api-key`. Record `X-RateLimit-Remaining`; the default limit is 10 requests per 24 hours.
 4. Write one receipt per graded derivation. Report all four numbers, or none.
-5. If a shell is to be trained, train it on the receipts in `wetware-hq/web` (§15) and commit it there. Nothing in this repository fits a net.
+5. If a shell is to be trained, train it on the receipts in `wetwareorg/web` (§15) and commit it there. Nothing in this repository fits a net.
 
 ## Not claimed
 

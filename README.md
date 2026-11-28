@@ -8,7 +8,7 @@
 
 A **plan** (a `.tess` file, defined in [`tesseract.md`](tesseract.md)) is one DNA sequence compiled for one machine: the tree of parts short enough for that machine to synthesize, the one-pot reactions that join them, and the junctions they are joined at. Composing the tree returns the target byte for byte, or the plan is not a plan.
 
-A synthesizer has a runlength — the longest strand it will write in one go. Any sequence longer than that can be written as a tree of pieces it can write, joined at junctions that fall on the target's own bases. So one fixed construction covers every target, the way one fixed network shape covers every image in the parent repository [`wetware-hq/web`](https://github.com/wetware-hq/web); the machine's runlength only sets how deep the tree is.
+A synthesizer has a runlength — the longest strand it will write in one go. Any sequence longer than that can be written as a tree of pieces it can write, joined at junctions that fall on the target's own bases. So one fixed construction covers every target, the way one fixed network shape covers every image in the parent repository [`wetwareorg/web`](https://github.com/wetwareorg/web); the machine's runlength only sets how deep the tree is.
 
 Why compile a chromosome this way:
 
@@ -68,7 +68,7 @@ nest    = D shallow webs -> one 2D-layer net    # s_k = tanh(s_(k-1) + a_k * ds_
 halt    = gate >= theta | budget out | frontier empty        # verdict is always "unverified"
 ```
 
-The nesting is the matryoshka: a shell is a `web` of web's own shape (2 in, two hidden layers of 64 sine units, 3 out), and `D` of them compose into one net of `2D` layers whose every layer is still a committed object with a root. Its two inputs are search dynamics — the share of the act budget spent, and how wrong the last prediction was — and nothing else, because a 4,547-number sine net can hold a halting surface and cannot read a sequence. A fresh shell is derived from the goal's seed and fitted by nobody; training one is `wetware-hq/web` §15's job, not this repository's.
+The nesting is the matryoshka: a shell is a `web` of web's own shape (2 in, two hidden layers of 64 sine units, 3 out), and `D` of them compose into one net of `2D` layers whose every layer is still a committed object with a root. Its two inputs are search dynamics — the share of the act budget spent, and how wrong the last prediction was — and nothing else, because a 4,547-number sine net can hold a halting surface and cannot read a sequence. A fresh shell is derived from the goal's seed and fitted by nobody; training one is `wetwareorg/web` §15's job, not this repository's.
 
 ```sh
 python ref/doll.py reason samples/epi-12k.fa out.doll --objective fewest_tiers --floors 120,250
@@ -82,7 +82,7 @@ A derivation is a record of a search, not evidence about the world: it never gra
 
 ## Up into helix
 
-A `dna:` page in [`wetware-hq/helix`](https://github.com/wetware-hq/helix) fixes a chromosome's `sequence-root` and length at mint. A plan's target root is *not* that value — the chain commitment is salted, `sha256(salt ‖ bases)`, so only a holder of the salt can link the two — so a plan attaches to a page by subject, and what a reader without the salt can check is the length. It attaches as a **scratch `plan` claim**: the plan root, the machine and the part count an agent proposes. It is a hypothesis and renders as one, until a print's read-back agrees with it ([`systems/commit-plan.md`](systems/commit-plan.md)).
+A `dna:` page in [`wetwareorg/helix`](https://github.com/wetwareorg/helix) fixes a chromosome's `sequence-root` and length at mint. A plan's target root is *not* that value — the chain commitment is salted, `sha256(salt ‖ bases)`, so only a holder of the salt can link the two — so a plan attaches to a page by subject, and what a reader without the salt can check is the length. It attaches as a **scratch `plan` claim**: the plan root, the machine and the part count an agent proposes. It is a hypothesis and renders as one, until a print's read-back agrees with it ([`systems/commit-plan.md`](systems/commit-plan.md)).
 
 ## What is in this repository
 

@@ -1,4 +1,4 @@
-"""`tmap1` tensor maps (wetware-hq/web contract §14) of this repository's two objects.
+"""`tmap1` tensor maps (wetwareorg/web contract §14) of this repository's two objects.
 
 A `plan` map is a tess1 plan's tree as named tensors; a `doll` map is a doll1 derivation's trace as
 named tensors (§11). Both are **views**: roots, spans, the tree, the trace and the shape, never a

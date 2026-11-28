@@ -50,7 +50,7 @@ def longest_run(seq):
 
 
 def seq_root(seq):
-    """A target is named by the sha256 of its bases as ASCII, as in `wetware-hq/web` §9."""
+    """A target is named by the sha256 of its bases as ASCII, as in `wetwareorg/web` §9."""
     return hashlib.sha256(seq.encode("ascii")).hexdigest()
 
 
