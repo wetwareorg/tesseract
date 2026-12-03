@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Consolidated into [`wetwareorg/web`](https://github.com/wetwareorg/web) (`web1` / `dna1`) and [`wetwareorg/procedure`](https://github.com/wetwareorg/procedure) (`.pro` reactor loop).
+
 # tesseract
 
 **Any chromosome, built from parts a machine can actually make — and checked base by base before anything is ordered.**
