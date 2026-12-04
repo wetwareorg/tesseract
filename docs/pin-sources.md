@@ -28,7 +28,7 @@ Every external input is pinned by a stable identifier — a DOI, or a repository
 | Claim | Source |
 |---|---|
 | A sequence longer than a synthesizer's runlength can be built from shorter pieces joined in tiers, up to a whole designed chromosome | Richardson et al. (2017) Design of a synthetic yeast genome. *Science* 355(6329), 1040–1044. doi:10.1126/science.aaf4557 |
-| Parent repository: media stored as the weights of a shallow network, written as synthetic DNA (`dna1`) and as indexed oligo pools (`pool1`) | `wetware-hq/web`, contract §9–§10 |
+| Parent repository: media stored as the weights of a shallow network, written as synthetic DNA (`dna1`) and as indexed oligo pools (`pool1`) | `wetwareorg/web`, contract §9–§10 |
 | Oligo pools with index and parity reconstruct a sequence from unordered, lossy reads | Goldman et al. (2013) Towards practical, high-capacity, low-maintenance information storage in synthesized DNA. *Nature* 494, 77–80. doi:10.1038/nature11875 |
 
 The construction is a claim about software: the plan composes to the target. That a pot ligates, that a host carries an episome, or that a printed molecule matches the plan are not claimed here.
@@ -59,8 +59,8 @@ The Type II half (contract §11, `docs/distil-type-ii.md`) relies on these and o
 |---|---|
 | Behaviour splits into a fast, automatic process and a slow, deliberate one; the two names this repository borrows | Kahneman (2011) *Thinking, Fast and Slow*. Farrar, Straus and Giroux. ISBN 978-0374275631. Borrowed as engineering vocabulary; no claim about human cognition is made. |
 | The seed: natural language to a molecular artifact in two stages, a cheap generator and a stronger re-ranker over sampled candidates — the predict-then-act split `doll1` takes and the generator/re-ranker split it leaves as a hypothesis | `westlake-repl/Denovo-Pinal`, commit `8ec0c4d0093867cc8adb667803965709baf7fad4`, `README.md` sha256 `e47cfe25f10ea5b9059ceea25cc99b7601c65a28cece57b6c938d8ffce93d839`; Dai et al., *Programmable design of functional proteins from natural language*, bioRxiv 2024.08.01.606258. **Cited and pinned, never vendored**; no weight, token or sequence of it is in this repository. |
-| The Type I half: the seven principles of a reflex machine, which D1–D7 are written against | `wetware-hq/tulip`, commit `a2b956086f97d547f267efa47f3efabbd48995d6`, `docs/distil-type-i.md` |
-| A shell's shape, byte form and the only sanctioned way to fit one | `wetware-hq/web`, commit `5588dfa59e4bf74319080bb551162bfd4649c810`, contract §2 (a web's weights), §14 (tensor maps), §15 (`fit`, `optim_step`, LoRA adapters) |
+| The Type I half: the seven principles of a reflex machine, which D1–D7 are written against | `wetwareorg/tulip`, commit `a2b956086f97d547f267efa47f3efabbd48995d6`, `docs/distil-type-i.md` |
+| A shell's shape, byte form and the only sanctioned way to fit one | `wetwareorg/web`, commit `5588dfa59e4bf74319080bb551162bfd4649c810`, contract §2 (a web's weights), §14 (tensor maps), §15 (`fit`, `optim_step`, LoRA adapters) |
 | Sine networks of this shape approximate a smooth field over their input coordinates — why a 2-input shell can hold a halting surface and cannot read a sequence | SIREN, arXiv:2006.09661; universal approximation, Cybenko (1989) doi:10.1007/BF02551274 |
 
 ## Benchmarks

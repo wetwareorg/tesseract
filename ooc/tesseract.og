@@ -5,7 +5,7 @@ updated: 2026-11-28
 domain: tesseract|dna-assembly|type-iis|oligopool|chromosome|machine-compiler|tensor-map|type-ii-reasoning|doll1|matryoshka
 scope: all
 governs: docs/follow-agent-contract.md
-checksum: sha256:893bf7f3c6cdffd04c0a0e54432414ad6f0d7660e2d6f77258757d1c2bc39139
+checksum: sha256:99245492ba3e0b5824d4754e0e4deb720225a161d7470bef78073c7b1817eedb
 ::end
 
 ::schema
@@ -162,7 +162,7 @@ Load systems/order-pool.md; run ref/tess.py order.
 ref=ref/tmap.py|kind=plan|view-not-exact|no-base|tensors=plan_root,target_root,part_span,pot_child,pot_tier,pot_span,pot_hamming,shape,machine|dtype=tensorflow-DataType|root=sha256(bytes)|web-contract-§14|T11
 ::end
 ::full
-Load docs/follow-agent-contract.md §10, then wetware-hq/web contract §14. of_plan composes the plan first; every sample plan's tensor root is pinned in tesseract.json tensors.
+Load docs/follow-agent-contract.md §10, then wetwareorg/web contract §14. of_plan composes the plan first; every sample plan's tensor root is pinned in tesseract.json tensors.
 ::end
 ::edges
 ->[:requires] contract

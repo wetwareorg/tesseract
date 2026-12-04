@@ -19,7 +19,7 @@
       "shape": [2, 64, 64, 3],
       "omega0": 30,
       "sources": ["fresh"],
-      "note": "a shell is a web of wetware-hq/web \u00a72 shape; fitting one is web \u00a715, never here"
+      "note": "a shell is a web of wetwareorg/web \u00a72 shape; fitting one is web \u00a715, never here"
     }
   },
   "sources": {
@@ -34,13 +34,13 @@
       "use": "the junction-optimisation design omega1 is named after and deliberately simpler than"
     },
     "web": {
-      "url": "https://github.com/wetware-hq/web",
+      "url": "https://github.com/wetwareorg/web",
       "commit": "2f7f63f6fa33907c677642f374103c2a473b857c",
       "licence": "MIT",
       "use": "parent specbase: dna1 sequences (contract \u00a79), pool1 oligo pools (\u00a710)"
     },
     "helix": {
-      "url": "https://github.com/wetware-hq/helix",
+      "url": "https://github.com/wetwareorg/helix",
       "commit": "1b290404790f76c9b9a9685188fd5281c1f0795a",
       "licence": "MIT",
       "use": "dna: chromosome pages a plan attaches to as a scratch claim, by subject; their sequence-root is salted (sha256(salt || bases)) and is not a plan target root (contract \u00a79)"
@@ -54,7 +54,7 @@
       "use": "the seed of the Type II half: natural language to a molecular artifact in two stages, a cheap generator and a stronger re-ranker (contract \u00a711, docs/distil-type-ii.md)"
     },
     "tulip": {
-      "url": "https://github.com/wetware-hq/tulip",
+      "url": "https://github.com/wetwareorg/tulip",
       "commit": "a2b956086f97d547f267efa47f3efabbd48995d6",
       "licence": "MIT",
       "use": "the Type I half: docs/distil-type-i.md, the reflex principles P1-P7 that D1-D7 are written against"
@@ -71,7 +71,7 @@
       "use": "the submission envelope and batch semantics a derivation is scored through (contract \u00a712, systems/benchmark-reasoning.md)"
     },
     "bases": {
-      "url": "https://github.com/wetware-hq/bases",
+      "url": "https://github.com/wetwareorg/bases",
       "licence": "MIT",
       "use": "ERC-721 chromosome tokens behind dna: pages; root = sha256(salt || bases), length fixed at mint"
     }
@@ -386,7 +386,7 @@
     "format": "tmap1",
     "kinds": ["plan", "doll"],
     "exact": false,
-    "spec": "wetware-hq/web docs/follow-agent-contract.md \u00a714 @ ca14cd7b225c3fd083948dcc0f9c307900ba87f4",
+    "spec": "wetwareorg/web docs/follow-agent-contract.md \u00a714 @ ca14cd7b225c3fd083948dcc0f9c307900ba87f4",
     "reference": "ref/tmap.py",
     "maps": [
       { "plan": "samples/epi-12k.m0-chip.tess", "root": "7987ea7474e95ee690e5786577823561bd04ced19e1822151204b2add62cd730", "bytes": 2231 },

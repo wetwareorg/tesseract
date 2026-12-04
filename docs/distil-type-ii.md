@@ -2,7 +2,7 @@
 
 `type: resource.design` · `spec: agent.design` · subordinate to `docs/follow-agent-contract.md`, which governs on any conflict.
 
-Dual-process theory splits behaviour into a fast, automatic Type I process and a slow, deliberate Type II one (`pin-sources.md` §Reasoning). The Type I half of this stack is already written down as the seven principles of a reflex machine: present percept only, a fixed table, same percept → same act, no model, a narrow envelope, delegated authority, zero bits per act (`wetware-hq/tulip`, `docs/distil-type-i.md`). This page is the other half: what a Type II machine must do to earn the name, as rules a reader can check against a `.doll` file, each with the refusal code that catches its violation.
+Dual-process theory splits behaviour into a fast, automatic Type I process and a slow, deliberate Type II one (`pin-sources.md` §Reasoning). The Type I half of this stack is already written down as the seven principles of a reflex machine: present percept only, a fixed table, same percept → same act, no model, a narrow envelope, delegated authority, zero bits per act (`wetwareorg/tulip`, `docs/distil-type-i.md`). This page is the other half: what a Type II machine must do to earn the name, as rules a reader can check against a `.doll` file, each with the refusal code that catches its violation.
 
 ## Specification
 
@@ -40,11 +40,11 @@ D3 and D7 are the two that matter. A system that predicts nothing is a generator
 
 ## What the shells are, and are not
 
-A shell is a `web`: 2 inputs, two hidden layers of 64 sine units, 3 outputs, the shape `wetware-hq/web` fits images with (contract §11, web §2). Composition is residual: `s_k = tanh(s_(k-1) + α_k · Δs_k)` with `(Δs_k, g_k) = shell_k(s_(k-1))`, so `D` shallow nets are one deeper net whose every layer is still a committed object with a root — the matryoshka ([MCHU-95](https://linear.app/mchu001/issue/MCHU-95)).
+A shell is a `web`: 2 inputs, two hidden layers of 64 sine units, 3 outputs, the shape `wetwareorg/web` fits images with (contract §11, web §2). Composition is residual: `s_k = tanh(s_(k-1) + α_k · Δs_k)` with `(Δs_k, g_k) = shell_k(s_(k-1))`, so `D` shallow nets are one deeper net whose every layer is still a committed object with a root — the matryoshka ([MCHU-95](https://linear.app/mchu001/issue/MCHU-95)).
 
 The two inputs are search dynamics, not semantics: how much of the act budget is spent, and how wrong the world model just was. This is deliberate. A 4,547-parameter sine net over two coordinates can hold a smooth halting surface; it cannot read a DNA target, a junction or a machine row, and nothing here asks it to. A fresh shell is a frozen pseudo-random surface derived from the goal's seed, so a derivation with untrained shells is an exhaustive best-first search with a published stopping rule — and that is the honest baseline a trained shell has to beat.
 
-Training a shell is the outer loop's job, not this repository's: fit a web on the `receipt` records a benchmark run leaves (§12) with `wetware-hq/web` §15 (`fit`, `optim_step`, LoRA `adapter` maps), commit it, and name it by its web root. Nothing in a `.doll` changes when a shell is trained except which bytes its root names.
+Training a shell is the outer loop's job, not this repository's: fit a web on the `receipt` records a benchmark run leaves (§12) with `wetwareorg/web` §15 (`fit`, `optim_step`, LoRA `adapter` maps), commit it, and name it by its web root. Nothing in a `.doll` changes when a shell is trained except which bytes its root names.
 
 ## Hypotheses
 

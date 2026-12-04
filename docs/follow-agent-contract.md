@@ -44,8 +44,8 @@ reason = "reason.md"             # the .doll derivation format: extension, media
 reasoner = "ref/doll.py"         # the reference Type II reasoner: search, nesting, replay, §11
 typeii = "docs/distil-type-ii.md"  # the operating principles of a Type II machine, D1-D7
 benchmark = "systems/benchmark-reasoning.md"  # the Artificial Analysis envelope and the four numbers, §12
-parent = "wetware-hq/web"        # dna1 sequences (web contract §9), pool1 oligos (§10)
-up = "wetware-hq/helix"          # dna: pages, scratch plan claims (§9 here)
+parent = "wetwareorg/web"        # dna1 sequences (web contract §9), pool1 oligos (§10)
+up = "wetwareorg/helix"          # dna: pages, scratch plan claims (§9 here)
 order = "systems/order-pool.md"
 ```
 
@@ -242,7 +242,7 @@ Downward, a target may be any `ACGT` sequence, including one that carries a `dna
 
 ## §10 Tensor maps `tmap1`
 
-This repository owns two object kinds, and each has exactly one tensor map in the universal form `wetware-hq/web` contract §14 defines: named tensors, each a `TensorProto` (TensorFlow `DataType`, shape, row-major `tensor_content`), named by a **tensor root** `sha256` of the map's bytes. The kind `plan` is a plan's tree; the kind `doll` is a derivation's trace (§11). `ref/tmap.py` is the reference: standard library only, it writes web's bytes record for record in three dtypes (float32, uint8, uint32). Any other map is read with web's `ref/tensor.py`.
+This repository owns two object kinds, and each has exactly one tensor map in the universal form `wetwareorg/web` contract §14 defines: named tensors, each a `TensorProto` (TensorFlow `DataType`, shape, row-major `tensor_content`), named by a **tensor root** `sha256` of the map's bytes. The kind `plan` is a plan's tree; the kind `doll` is a derivation's trace (§11). `ref/tmap.py` is the reference: standard library only, it writes web's bytes record for record in three dtypes (float32, uint8, uint32). Any other map is read with web's `ref/tensor.py`.
 
 | Tensor | dtype | Shape | What it holds |
 |---|---|---|---|
@@ -297,7 +297,7 @@ A `doll` map is a view of the *trace*: a reader gets the shape of the search —
 
 ## §11 Type II reasoning `doll1`
 
-Everything above is Type I: `compile` is a fixed procedure that maps one target and one machine to one plan, with no search, no model of its own and nothing to spend (`distil-type-ii.md`, against the reflex principles P1–P7 of `wetware-hq/tulip`). §11 is the other process: a **derivation** that is given several machines and an objective, predicts before it acts, pays for each act, nests shallow nets into a deeper one to decide when it has had enough, and emits one plan — which `compose` (§4), and only `compose`, then checks. `reason.md` names the file; `ref/doll.py` is the reference.
+Everything above is Type I: `compile` is a fixed procedure that maps one target and one machine to one plan, with no search, no model of its own and nothing to spend (`distil-type-ii.md`, against the reflex principles P1–P7 of `wetwareorg/tulip`). §11 is the other process: a **derivation** that is given several machines and an objective, predicts before it acts, pays for each act, nests shallow nets into a deeper one to decide when it has had enough, and emits one plan — which `compose` (§4), and only `compose`, then checks. `reason.md` names the file; `ref/doll.py` is the reference.
 
 ```text { type: notebook.cell }
 doll    := {"doll":1,"goal":goal,"shells":[shell],"frames":[frame],"spent":spent,"result":result,
@@ -313,7 +313,7 @@ root    := sha256(doll bytes), cited doll1:<root>
 ```
 
 - **The matryoshka.** A shell is a `web` (web §2 shape: 2 in, 64, 64, 3 out). `D` shells compose into one `2D`-layer residual net: with `(Δs_k, g_k) = shell_k(s_(k-1))`, the state is `s_k = tanh(s_(k-1) + α_k · Δs_k)` and the gate is `tanh(g_D)`, recorded as `gate_ppm` in millionths. Every shell is still an object with a root, so a deeper reasoner is a composition of committed shallow ones ([MCHU-95](https://linear.app/mchu001/issue/MCHU-95)). The state is two search-dynamics coordinates, mapped to `[-1, 1]`: the share of the act budget spent, and how wrong the last prediction was. A shell reads nothing else — no base, no part, no machine row.
-- **Shells are frozen unless the outer loop fitted them.** `source: "fresh"` means the weights are read off `sha256("doll1/shell" ‖ seed ‖ index ‖ counter)` at a web's own SIREN bounds, rounded to binary16: reproducible from the goal, and a model of nothing. A trained shell is a web fitted in `wetware-hq/web` (§15) and handed over as a `web` tensor map of this shape; any other shape or kind is `bad_shell`. Nothing in this repository fits a net.
+- **Shells are frozen unless the outer loop fitted them.** `source: "fresh"` means the weights are read off `sha256("doll1/shell" ‖ seed ‖ index ‖ counter)` at a web's own SIREN bounds, rounded to binary16: reproducible from the goal, and a model of nothing. A trained shell is a web fitted in `wetwareorg/web` (§15) and handed over as a `web` tensor map of this shape; any other shape or kind is `bad_shell`. Nothing in this repository fits a net.
 - **A goal offers a choice.** The candidates are every (machine, floor) pair the goal offers, an explicit floor equal to a machine's own being the same candidate as its default. Fewer than two is `unaccounted_cost`: one candidate is `compile`, and `compile` is the Type I half. An act is started only while the acts and the millibits left can pay for it.
 - **Predict, then act.** A step ranks the open candidates by `project` (§6) under the goal's objective, ties broken by the `sha256` of the candidate, and acts on the first: `compile`, then `compose`. The act records the plan root or the §5 code it was refused with, and `surprise_ppm`, the relative error of the prediction it just paid for.
 - **Cost.** Naming one option out of `m` costs `ceil(1000 · log2(m))` millibits, charged at the branch and at every act. `spent` also counts acts, backtracks, pots composed and predictions made. A derivation whose counters are not the frame sums, or that claims to have cost nothing, is `unaccounted_cost`: a free derivation is a reflex (P7), and a reflex is `compile`.
@@ -332,7 +332,7 @@ A derivation is scoreable without being a model. `ref/doll.py submit` writes one
 
 ## Citations
 
-See [`pin-sources.md`](pin-sources.md). Sources are cited and pinned, never vendored — in particular `RomeroLab/omega`, which is GPL-3 and is pinned by commit, not copied. The Type II half (§11) pins dual-process theory, the seed that maps natural language to a molecular artifact, the Type I principles in `wetware-hq/tulip`, and the shell shape and fitting rules in `wetware-hq/web` §2, §14 and §15.
+See [`pin-sources.md`](pin-sources.md). Sources are cited and pinned, never vendored — in particular `RomeroLab/omega`, which is GPL-3 and is pinned by commit, not copied. The Type II half (§11) pins dual-process theory, the seed that maps natural language to a molecular artifact, the Type I principles in `wetwareorg/tulip`, and the shell shape and fitting rules in `wetwareorg/web` §2, §14 and §15.
 
 ## Falsification
 
